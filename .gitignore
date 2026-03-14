@@ -1,0 +1,8 @@
+__pycache__/
+*.pkl
+.ipynb_checkpoints/
+.vscode/
+hyperion/
+.gemini/
+
+# Keep PNGs and CSVs so GitHub repo is complete
